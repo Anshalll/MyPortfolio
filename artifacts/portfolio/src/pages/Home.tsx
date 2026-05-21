@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import BinaryRain from "@/components/BinaryRain";
 import { motion, useScroll, useSpring } from "framer-motion";
 import { 
   Terminal, 
@@ -47,6 +48,7 @@ export default function Home() {
 
   return (
     <div className="relative min-h-screen bg-background text-foreground overflow-hidden font-sans">
+      <BinaryRain />
       <div className="scanline" />
       
       {/* Progress bar */}
