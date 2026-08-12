@@ -88,11 +88,11 @@ export default function Home() {
               System Online. Access Granted.
             </motion.div>
             
-            <motion.h1 variants={childVariants} className="text-5xl md:text-7xl font-bold font-mono tracking-tight">
-              [Your Name]
+            <motion.h1 variants={childVariants} className="text-5xl md:text-7xl font-bold font-mono tracking-tight !text-white">
+              Anshal Kumar
             </motion.h1>
             
-            <motion.h2 variants={childVariants} className="text-2xl md:text-3xl text-muted-foreground font-mono">
+            <motion.h2 variants={childVariants} className="text-2xl md:text-3xl !text-white font-mono">
               <span className="text-primary">{">"}</span> Cybersecurity Student | Penetration Tester | AI Security Researcher
             </motion.h2>
             
@@ -259,10 +259,10 @@ export default function Home() {
             </CardHeader>
             <CardContent className="relative z-10">
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <StatBox label="Global Rank" value="#12,500" />
-                <StatBox label="Percentile" value="Top 5%" />
-                <StatBox label="Rooms Completed" value="150+" />
-                <StatBox label="Streaks" value="45 Days" />
+                <StatBox label="Global Rank" value="#170,000" />
+                <StatBox label="Percentile" value="Top 8%" />
+                <StatBox label="Rooms Completed" value="65+" />
+                <StatBox label="Streaks" value="30 Days" />
               </div>
             </CardContent>
             <CardFooter className="relative z-10 pt-4">
